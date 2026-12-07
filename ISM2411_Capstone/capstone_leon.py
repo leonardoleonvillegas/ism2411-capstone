@@ -16,11 +16,6 @@ Business Questions:
   4. Which Florida region has the highest default rate, and is it the same
      region that loses the most money?
 
-AI Disclosure: [Fill in honestly per the course AI policy — e.g. "I used
-Claude (Anthropic) to help write the cleaning and analysis code, the
-charts, and a first draft of the report; I reviewed and ran everything."]
-"""
-
 from pathlib import Path
 
 import pandas as pd
